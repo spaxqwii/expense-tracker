@@ -33,4 +33,5 @@ Thumbs.db
 
 # Local test artifacts
 expenses.db
-.terraform.lock.hcl env.sh
+.terraform.lock.hcl
+env.sh
