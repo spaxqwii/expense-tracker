@@ -2,7 +2,8 @@ import boto3
 import uuid
 from decimal import Decimal
 
-dynamodb = boto3.resource("dynamodb")
+import os
+dynamodb = boto3.resource("dynamodb", endpoint_url=os.getenv("DYNAMODB_ENDPOINT"))
 table = dynamodb.Table("expenses")
 
 def create_expense(expense_data: dict):
